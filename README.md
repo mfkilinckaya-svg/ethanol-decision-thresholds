@@ -21,6 +21,10 @@ The original project used locally prepared inputs with the following paths relat
 
 Some scripts depend on outputs from earlier scripts. Inspect each input and output constant at the top of a script before running it. Run them only on a computer where you are authorised to hold the restricted files. The original analysis used Python 3.14.7 and NumPy 2.5.5.
 
+## AI assistance and restricted data
+
+The author confirms that no MIMIC-IV data were transferred to ChatGPT. MIMIC-IV extraction and analysis were run by the author in a terminal. ChatGPT assisted with generic analysis-code development and manuscript editing. This statement records the author's account of the workflow; it is not an independent audit of data transfers. Independent verification is documented in [validation/README.md](validation/README.md); a completed expert report will be added after review and permission to publish.
+
 ## Precision and module audit
 
 `scripts/01_precision_model.py` uses the six accepted `instrument = ALL` lot summaries. This combines measurements from two cobas c703 modules within each lot. The added `scripts/11_module_precision_audit.py` reads the same local summary and reconstructs the combined sum of squares as the sum of within-module and between-module components. Run locally:
