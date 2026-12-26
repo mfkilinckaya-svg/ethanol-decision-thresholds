@@ -44,7 +44,7 @@ def write(name, header, rows):
 with (BASE / "data/FARS/fars_ethanol_clean.csv").open(encoding="utf-8-sig") as f:
     counts = Counter(float(r["ethanol_mg_dL"]) for r in csv.DictReader(f) if r["result_type"] == "numeric")
 rows = []
-g = np.linspace(-6, 6, 121); gw = np.exp(-g * g / 2); gw /= gw.sum()
+g = np.linspace(-6, 6, 1200); gw = np.exp(-g * g / 2); gw /= gw.sum()
 for m, a in MODELS.items():
     for t in T:
         band = {x: k for x, k in counts.items() if abs(x - t) <= 0.05 * t + 1e-9}; n = sum(band.values())
