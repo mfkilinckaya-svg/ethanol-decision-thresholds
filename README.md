@@ -23,7 +23,7 @@ Some scripts depend on outputs from earlier scripts. Inspect each input and outp
 
 ## AI assistance and restricted data
 
-The author confirms that no MIMIC-IV data were transferred to ChatGPT. MIMIC-IV extraction and analysis were run by the author in a terminal. ChatGPT assisted with generic analysis-code development and manuscript editing. This statement records the author's account of the workflow; it is not an independent audit of data transfers. Independent verification is documented in [validation/README.md](validation/README.md); a completed expert report will be added after review and permission to publish.
+The author confirms that no MIMIC-IV data were transferred to ChatGPT. MIMIC-IV extraction and analysis were run by the author in a terminal. ChatGPT assisted with generic analysis-code development and manuscript editing. This statement records the author's account of the workflow; it is not an independent audit of data transfers. No independent verification has been done yet. [validation/README.md](validation/README.md) describes what such a review should cover. A check by the author himself is in [validation/author_check.md](validation/author_check.md).
 
 ## Precision and module audit
 
@@ -37,7 +37,7 @@ The module audit writes `results/tables/module_precision_audit.csv`, which is ig
 
 ## Numerical checks
 
-The original scripts include quadrature refinement (`08b`), Monte Carlo convergence (`08d`), source decomposition (`09a`), population decomposition (`09b`), and final structural validation (`09d`). These are internal checks of numerical implementation. An independent expert review is a separate step and will be documented after it occurs.
+The original scripts include quadrature refinement (`08b`), Monte Carlo convergence (`08d`), source decomposition (`09a`), population decomposition (`09b`), and final structural validation (`09d`). These are internal checks of numerical implementation. The author's own check in `validation/author_check.py` is also not independent. An independent expert review is a separate step and has not been done.
 
 ## Code inventory
 
